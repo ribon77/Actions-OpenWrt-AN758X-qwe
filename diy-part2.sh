@@ -223,4 +223,9 @@ fi
 # 而加密只是可选增强。
 [ -f scripts/diy-part2-crypto.sh ] && . ./scripts/diy-part2-crypto.sh || true
 
+
+if [ "$PROFILE" = "fiberhome_hg5585f-ct" ]; then
+    rm -f package/kernel/mt76/patches/120-wifi-mt76-mt7996-add-mt7990-npu-offload-support.patch
+fi
+
 echo "🎉 diy-part2.sh 执行完毕 (author=$FW_AUTHOR)"
